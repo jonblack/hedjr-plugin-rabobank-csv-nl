@@ -1,0 +1,6 @@
+"IBAN/BBAN","Munt","BIC","Volgnr","Datum","Rentedatum","Bedrag","Saldo na trn","Tegenrekening IBAN/BBAN","Naam tegenpartij","Naam uiteindelijke partij","Naam initiërende partij","BIC tegenpartij","Code","Batch ID","Transactiereferentie","Machtigingskenmerk","Incassant ID","Betalingskenmerk","Omschrijving-1","Omschrijving-2","Omschrijving-3","Reden retour","Oorspr bedrag","Oorspr munt","Koers"
+"NL00RABO0123456789","EUR","RABONL2U","000000000000012001","2026-06-02","2026-06-02","-34,99","+1965,01","NL22ABNA0123456789","Bol.com B.V.","","","ABNANL2A","id","","0050001234567890","","","","Bestelling 4812 bol.com","","","","","",""
+"NL00RABO0123456789","EUR","RABONL2U","000000000000012002","2026-06-13","2026-06-13","-54,32","+1910,69","","Albert Heijn 1234","","","","bc","","","","","","Apple Pay","","","","","",""
+"NL00RABO0123456789","EUR","RABONL2U","000000000000012003","2026-06-25","2026-06-25","+3250,00","+5160,69","NL11INGB0123456789","Werkgever BV","","","INGBNL2A","cb","","","","","","Salaris juni 2026","","","","","",""
+"NL00RABO0123456789","EUR","RABONL2U","000000000000012004","2026-06-28","2026-06-28","-1102,40","+4058,29","NL44INGB0005555555","Energie Maatschappij NV","","","INGBNL2A","ei","","","EM-12345","NL00ZZZ123456780000","998877","Jaarafrekening 2025 klantnummer","123456","","","","",""
+

@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-06-02",
+    "total": "-34.99",
+    "payee_name": "Bol.com B.V.",
+    "memo": "Bestelling 4812 bol.com"
+  },
+  {
+    "date": "2026-06-13",
+    "total": "-54.32",
+    "payee_name": "Albert Heijn 1234",
+    "memo": "Apple Pay"
+  },
+  {
+    "date": "2026-06-25",
+    "total": "3250.00",
+    "payee_name": "Werkgever BV",
+    "memo": "Salaris juni 2026"
+  },
+  {
+    "date": "2026-06-28",
+    "total": "-1102.40",
+    "payee_name": "Energie Maatschappij NV",
+    "memo": "Jaarafrekening 2025 klantnummer 123456"
+  }
+]
