@@ -3,6 +3,7 @@ name = "hedjr-plugin-rabobank-csv-nl"
 version = "0.1.0"
 edition = "2021"
 description = "Reads Rabobank (Netherlands) CSV exports"
+authors = ["hedjr"]
 license = "MIT"
 publish = false
 

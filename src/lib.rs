@@ -74,15 +74,7 @@ impl Columns {
 
 impl BankTransactionImporter for RabobankCsv {
     fn metadata() -> Metadata {
-        Metadata {
-            id: "rabobank-csv-nl".to_string(),
-            name: "Rabobank (NL) CSV".to_string(),
-            version: env!("CARGO_PKG_VERSION").to_string(),
-            description: env!("CARGO_PKG_DESCRIPTION").to_string(),
-            author: "hedjr".to_string(),
-            homepage: None,
-            license: Some(env!("CARGO_PKG_LICENSE").to_string()),
-        }
+        hedjr_plugin_sdk::metadata!(name: "Rabobank (NL) CSV")
     }
 
     fn name() -> String {
