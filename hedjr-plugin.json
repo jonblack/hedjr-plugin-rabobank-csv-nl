@@ -1,8 +1,8 @@
 {
   "id": "rabobank-csv-nl",
+  "name": "Rabobank (NL) CSV",
   "version": "0.1.0",
-  "api": "0.1",
-  "versions": {
-    "0.1.0": "0.1"
-  }
+  "description": "Reads Rabobank (Netherlands) CSV exports",
+  "author": "Jon Black",
+  "license": "MIT"
 }

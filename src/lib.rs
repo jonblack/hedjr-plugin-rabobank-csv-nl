@@ -4,7 +4,7 @@
 
 use hedjr_plugin_sdk::{
     decode_text, has_extension, parse_date, parse_decimal, BankTransactionImporter, ImportError,
-    Metadata, Options, Row,
+    Options, Row,
 };
 
 pub struct RabobankCsv;
@@ -73,14 +73,6 @@ impl Columns {
 }
 
 impl BankTransactionImporter for RabobankCsv {
-    fn metadata() -> Metadata {
-        hedjr_plugin_sdk::metadata!(name: "Rabobank (NL) CSV")
-    }
-
-    fn name() -> String {
-        "Rabobank (NL) CSV".to_string()
-    }
-
     fn file_extensions() -> Vec<String> {
         vec!["csv".to_string()]
     }
