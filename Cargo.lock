@@ -260,6 +260,7 @@ dependencies = [
 [[package]]
 name = "hedjr-plugin-sdk"
 version = "0.2.0"
+source = "git+https://github.com/hedjr/hedjr-plugin-sdk?tag=0.2.0#736b879619958e78e4439299c1cc9a012cb20ef0"
 dependencies = [
  "chrono",
  "rust_decimal",

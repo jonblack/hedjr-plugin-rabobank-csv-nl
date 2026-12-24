@@ -12,9 +12,7 @@ publish = false
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-# hedjr-plugin-sdk isn't on crates.io yet, so this builds against a hedjr
-# checkout next to this repository. Drop `path` once 0.2 is published.
-hedjr-plugin-sdk = { version = "0.2", path = "../hedjr/plugin-sdk" }
+hedjr-plugin-sdk = { git = "https://github.com/hedjr/hedjr-plugin-sdk", tag = "0.2.0" }
 csv = "1.3.0"
 
 [profile.release]

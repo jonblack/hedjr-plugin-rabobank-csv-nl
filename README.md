@@ -7,9 +7,6 @@ install it under Settings → Plugins → Community.
 
 ## Building
 
-The SDK isn't on crates.io yet, so this builds against a hedjr checkout at
-`../hedjr`.
-
 ```sh
 rustup target add wasm32-wasip2
 cargo test                                         # native tests
@@ -29,8 +26,9 @@ To try a build in a local hedjr, run hedjr with
    hedjr-plugin write-manifest target/wasm32-wasip2/release/hedjr_plugin_rabobank_csv_nl.wasm
    ```
 
-   `hedjr-plugin` is on your PATH or builds from a hedjr checkout with
-   `cargo build -p hedjr --bin hedjr-plugin`. Commit the updated
+   `hedjr-plugin` is on your PATH or builds from a checkout of
+   [hedjr-plugin-sdk](https://github.com/hedjr/hedjr-plugin-sdk) with
+   `cargo build -p hedjr-plugin`. Commit the updated
    `hedjr-plugin.json` — the command keeps every published version and
    refuses a version downgrade or an api change.
 2. Tag the version (`git tag 0.2.0 && git push origin 0.2.0`), and attach
